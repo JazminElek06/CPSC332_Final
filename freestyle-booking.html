@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+      Freestyle Ice Booking | Daytona Ice Arena
+    </title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      .freestyle-calendar{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;background:#d6e5ef;padding:1rem}.freestyle-calendar .calendar-day{background:#fff;min-height:130px;padding:1rem}.freestyle-calendar .day-label{font-weight:800;color:#07589b}.freestyle-calendar button{display:flex;flex-direction:column;align-items:flex-start;width:100%;margin-top:8px;padding:8px;border:2px solid #07589b;background:#e9f6ff;color:#07589b;font-weight:700;cursor:pointer;text-align:left}.freestyle-calendar button small{margin-top:.25rem;font-weight:600}.freestyle-calendar button:hover{background:#ffc800}.booking-modal{display:none;position:fixed;inset:0;background:rgba(0,20,50,.7);z-index:30;place-items:center;padding:1rem}.booking-modal.open{display:grid}.booking-modal .form-card{width:min(600px,100%);max-height:90vh;overflow:auto}.booking-close{float:right;border:0;background:transparent;font-size:1.5rem;cursor:pointer}.booking-confirmation{margin-top:1rem;color:#13682a;font-weight:700}
+    </style>
+  </head>
+  <body>
+    <div class="announcement">
+      FREESTYLE ICE BOOKING
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <img src="assets/DIA_Logo.png" alt="Daytona Ice Arena logo">
+      </a>
+      <button class="menu-toggle">
+        ☰
+      </button>
+      <nav class="main-nav">
+      </nav>
+    </header>
+    <main class="subpage page-wrap">
+      <section class="page-title">
+        <p class="eyebrow">
+          RESERVE YOUR PRACTICE TIME
+        </p>
+        <h1>
+          Freestyle Ice Booking
+        </h1>
+        <p>
+          Select an available freestyle session, submit your skater information, and the rink can confirm the reservation.
+        </p>
+      </section>
+      
+      <h2 class="section-head">
+        Available Freestyle Sessions
+      </h2>
+      
+      <div class="freestyle-calendar" data-freestyle-calendar>
+        <p class="notice">
+          Loading available freestyle sessions...
+        </p>
+      </div>
+      <p id="booking-confirmation" class="booking-confirmation">
+      </p>
+    </main>
+    <div id="freestyle-modal" class="booking-modal">
+      <form class="form-card">
+        <button type="button" class="booking-close" data-close-modal>
+          ×
+        </button>
+        <h2>
+          Register for freestyle ice
+        </h2>
+        <div class="form-grid">
+          <div class="form-field full">
+            <label>
+              Selected session
+            </label>
+            <input name="session" readonly>
+          </div>
+          <div class="form-field">
+            <label>
+              Skater name
+            </label>
+            <input name="name" required>
+          </div>
+          <div class="form-field">
+            <label>
+              Email
+            </label>
+            <input name="email" type="email" required>
+          </div>
+          <div class="form-field">
+            <label>
+              Skater level
+            </label>
+            <select name="level">
+              <option>
+                Beginner
+              </option>
+              <option>
+                Intermediate
+              </option>
+              <option>
+                Advanced
+              </option>
+              <option>
+                Competitive
+              </option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>
+              Coach
+            </label>
+            <input name="coach" placeholder="Optional">
+          </div>
+          <div class="form-field full">
+            <label>
+              Notes
+            </label>
+            <textarea name="notes" placeholder="Special requests or questions">
+            </textarea>
+          </div>
+        </div>
+        <button class="button blue" type="submit">
+          Submit freestyle request
+        </button>
+      </form>
+    </div>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <a class="brand light" href="index.html">
+            <img src="assets/DIA_Logo.png" alt="Daytona Ice Arena logo">
+          </a>
+        </div>
+        <div>
+          <h3>
+            Explore
+          </h3>
+          <a href="figure-skating.html">
+            Figure Skating
+          </a>
+          <a href="calendar.html">
+            Calendar
+          </a>
+        </div>
+        <div>
+          <h3>
+            Contact
+          </h3>
+          <p>
+            386-256-3963
+            <br>
+            Daytona Beach, FL
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="app.js">
+    </script>
+  </body>
+</html>

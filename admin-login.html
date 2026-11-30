@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+      Admin Login | Daytona Ice Arena
+    </title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">
+          ❄
+        </span>
+        <span>
+          <b>
+            DAYTONA
+          </b>
+          <strong>
+            ICE
+          </strong>
+          <em>
+            ARENA
+          </em>
+        </span>
+      </a>
+    </header>
+    <main class="subpage page-wrap" style="max-width:650px">
+      <section class="page-title">
+        <p class="eyebrow">
+          STAFF ACCESS
+        </p>
+        <h1>
+          Admin login
+        </h1>
+        <p>
+          Manage events, rosters, registration links, and booking requests from one place.
+        </p>
+      </section>
+      <form class="form-card" id="admin-login">
+        <div class="form-field">
+          <label for="email">
+            Arena email
+          </label>
+          <input id="email" name="email" type="email" placeholder="admin@daytonaicearena.com" required>
+        </div>
+        <div class="form-field" style="margin-top:1rem">
+          <label for="password">
+            Password
+          </label>
+          <input id="password" name="password" type="password" required>
+        </div>
+        <div id="login-status">
+        </div>
+        <button class="button blue" type="submit" style="margin-top:1rem">
+          Sign in
+        </button>
+        
+      </form>
+    </main>
+    <footer class="site-footer">
+      <small>
+        Staff portal •
+        <a href="index.html">
+          Return to public site
+        </a>
+      </small>
+    </footer>
+    <script src="app.js">
+    </script>
+  </body>
+</html>

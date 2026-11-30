@@ -1,0 +1,1331 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Montserrat:wght@400;600;700;800&display=swap');
+:root {
+  --blue:#07589b;
+  --deep:#05376b;
+  --yellow:#ffc800;
+  --ink:#10233c;
+  --shadow:10px 10px 0 rgba(15,25,35,.28)
+}
+* {
+  box-sizing:border-box
+}
+body {
+  margin:0;
+  color:var(--ink);
+  background:linear-gradient(125deg,#f7fbff,#dcebf5 45%,#f4faff);
+  font-family:Montserrat,Arial,sans-serif
+}
+.announcement {
+  height:42px;
+  background:#333;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:1rem;
+  font:600 1rem 'Barlow Condensed';
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  overflow:hidden;
+  white-space:nowrap
+}
+.announcement span {
+  color:var(--yellow)
+}
+.site-header {
+  background:var(--blue);
+  border-bottom:10px solid var(--yellow);
+  min-height:118px;
+  display:flex;
+  align-items:center;
+  gap:3rem;
+  padding:0 max(4vw,24px);
+  position:relative;
+  z-index:5
+}
+.brand {
+  color:#fff;
+  display:flex;
+  align-items:center;
+  gap:.65rem;
+  text-decoration:none;
+  min-width:225px
+}
+.brand img {
+  width:82px;
+  height:82px;
+  object-fit:contain;
+  background:#fff;
+  border-radius:50%
+}
+.brand span:last-child {
+  display:flex;
+  flex-direction:column;
+  line-height:.78;
+  font-family:'Barlow Condensed';
+  font-style:italic
+}
+.brand b {
+  font-size:1.1rem;
+  letter-spacing:.12em
+}
+.brand strong {
+  font-size:3rem
+}
+.brand em {
+  font-size:1.15rem;
+  letter-spacing:.36em;
+  font-style:normal
+}
+.main-nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  flex:1
+}
+.main-nav a {
+  color:#fff;
+  text-decoration:none;
+  font-weight:800;
+  font-size:.94rem;
+  padding:.7rem .2rem
+}
+.main-nav a:hover,.main-nav .active {
+  color:var(--yellow);
+  text-decoration:underline
+}
+.menu-toggle {
+  display:none;
+  background:none;
+  border:0;
+  color:#fff;
+  font-size:1.8rem
+}
+.page-wrap {
+  width:min(1200px,calc(100% - 48px));
+  margin-inline:auto
+}
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.08fr .92fr;
+  gap:2rem;
+  padding-top:3.2rem
+}
+.feature-card,.news-panel,.program-card,.visit-section,.camp-card {
+  box-shadow:var(--shadow)
+}
+.feature-card {
+  min-height:400px;
+  border:12px solid var(--blue);
+  position:relative;
+  overflow:hidden
+}
+.photo-card {
+  background-image:linear-gradient(145deg,rgba(8,72,130,.12),rgba(1,25,65,.5)),var(--photo);
+  background-size:cover;
+  background-position:center
+}
+.feature-overlay {
+  position:absolute;
+  inset:auto 0 0;
+  padding:2rem;
+  color:#fff;
+  background:linear-gradient(transparent,rgba(0,15,40,.9))
+}
+.eyebrow {
+  color:var(--yellow);
+  font:700 1rem 'Barlow Condensed';
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  margin:0 0 .5rem
+}
+.feature-overlay h1,.news-panel h2,.visit-section h2 {
+  font-family:'Barlow Condensed';
+  font-size:clamp(2.5rem,5vw,4.5rem);
+  line-height:.95;
+  margin:.2rem 0 1rem
+}
+.news-panel {
+  background:var(--blue);
+  border:11px solid var(--yellow);
+  color:#fff;
+  padding:2rem;
+  display:flex;
+  flex-direction:column;
+  justify-content:center
+}
+.news-panel h2 {
+  font-size:clamp(2.5rem,4vw,4rem);
+  color:var(--yellow)
+}
+.news-panel p:not(.eyebrow),.info-card p,.info-card li,.camp-copy p:not(.eyebrow) {
+  line-height:1.7
+}
+.button {
+  display:inline-block;
+  text-decoration:none;
+  border:3px solid currentColor;
+  padding:.8rem 1.2rem;
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.06em
+}
+.button.yellow {
+  color:var(--blue);
+  background:var(--yellow)
+}
+.button.blue {
+  color:#fff;
+  background:var(--blue)
+}
+.text-link {
+  color:var(--yellow);
+  font-weight:800;
+  margin-top:1rem
+}
+.program-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:2rem;
+  padding-block:4rem
+}
+.program-card {
+  background:#d7e3ec;
+  border:10px solid var(--blue);
+  border-bottom:10px solid var(--yellow);
+  color:var(--blue);
+  text-decoration:none;
+  padding:1.5rem;
+  min-height:300px;
+  display:flex;
+  flex-direction:column
+}
+.card-art {
+  flex:1;
+  min-height:170px;
+  margin-bottom:1rem
+}
+.program-card h2 {
+  font:700 2.3rem 'Barlow Condensed';
+  margin:.2rem 0;
+  color:var(--yellow);
+  background:var(--blue);
+  padding:.5rem;
+  text-align:center
+}
+.program-card span {
+  font-weight:800;
+  margin-top:auto
+}
+.feature-strip {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2rem;
+  align-items:center;
+  background:var(--blue);
+  border:10px solid var(--yellow);
+  color:#fff;
+  margin-bottom:4rem
+}
+.strip-photo {
+  min-height:280px
+}
+.feature-strip>div:last-child {
+  padding:2rem
+}
+.feature-strip h2 {
+  font:700 3rem 'Barlow Condensed';
+  color:var(--yellow);
+  margin:.2rem 0 1rem
+}
+.visit-section {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  background:var(--blue);
+  border:11px solid var(--yellow);
+  color:#fff;
+  margin-bottom:4rem
+}
+.visit-section>div:first-child {
+  padding:3rem
+}
+.visit-section h2 {
+  color:var(--yellow);
+  font-size:3.5rem
+}
+.map-card {
+  min-height:330px;
+  background:linear-gradient(30deg,transparent 49%,#f5d86c 50% 54%,transparent 55%),linear-gradient(150deg,transparent 45%,#88b6ef 46% 52%,transparent 53%),#eef0d5;
+  position:relative
+}
+.pin {
+  position:absolute;
+  top:36%;
+  left:52%;
+  color:#d3232e;
+  font-size:5rem
+}
+.map-label {
+  position:absolute;
+  top:55%;
+  left:34%;
+  background:#fff;
+  color:var(--blue);
+  padding:.7rem;
+  font-weight:800
+}
+.site-footer {
+  background:var(--blue);
+  border-top:10px solid var(--yellow);
+  color:#fff;
+  padding:3rem max(5vw,24px) 1.5rem
+}
+.footer-inner {
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:2rem;
+  max-width:1200px;
+  margin:auto
+}
+.site-footer h3 {
+  color:var(--yellow);
+  font-family:'Barlow Condensed';
+  font-size:1.6rem
+}
+.site-footer a:not(.brand),.site-footer p {
+  display:block;
+  color:#fff;
+  text-decoration:none;
+  line-height:1.9
+}
+.subpage {
+  padding-block:3rem
+}
+.page-title {
+  background:var(--blue);
+  border:10px solid var(--yellow);
+  color:#fff;
+  padding:2.5rem;
+  box-shadow:var(--shadow);
+  margin-bottom:2rem
+}
+.page-title h1 {
+  font:700 clamp(3rem,7vw,6rem) 'Barlow Condensed';
+  color:var(--yellow);
+  margin:0
+}
+.page-title p {
+  font-size:1.15rem;
+  max-width:720px;
+  line-height:1.6
+}
+.content-grid,.camp-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:1.5rem
+}
+.info-card {
+  background:#fff;
+  border-left:8px solid var(--blue);
+  padding:1.5rem
+}
+.info-card h2,.camp-copy h2 {
+  color:var(--blue);
+  font-family:'Barlow Condensed';
+  font-size:2.2rem;
+  margin:.1rem 0 .7rem
+}
+.action-row {
+  display:flex;
+  gap:1rem;
+  flex-wrap:wrap;
+  margin-top:1rem
+}
+.section-head {
+  color:var(--blue);
+  font:700 3rem 'Barlow Condensed';
+  margin:3rem 0 1rem
+}
+.coach-grid,.roster-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem
+}
+.coach,.roster {
+  background:#fff;
+  border:4px solid var(--blue);
+  padding:1.1rem
+}
+.coach .avatar {
+  height:120px;
+  background:#d9eaf5;
+  display:grid;
+  place-items:center;
+  font-size:4rem
+}
+.form-card {
+  background:#fff;
+  padding:1.5rem;
+  border:4px solid var(--blue);
+  box-shadow:var(--shadow);
+  max-width:760px
+}
+.form-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:1rem
+}
+.form-field {
+  display:flex;
+  flex-direction:column;
+  gap:.35rem
+}
+.form-field.full {
+  grid-column:1/-1
+}
+.form-field input,.form-field select,.form-field textarea {
+  font:inherit;
+  border:2px solid #a8bfce;
+  padding:.8rem;
+  background:#f8fbfd
+}
+.form-field textarea {
+  min-height:120px
+}
+.notice {
+  padding:1rem;
+  background:#fff5c9;
+  border-left:5px solid var(--yellow);
+  margin:1rem 0
+}
+.calendar-grid {
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  background:#fff;
+  border:4px solid var(--blue)
+}
+.calendar-grid>div {
+  padding:1rem;
+  border:1px solid #d6e1e8;
+  min-height:90px
+}
+.calendar-grid .day-name {
+  min-height:auto;
+  background:var(--blue);
+  color:#fff;
+  font-weight:800;
+  text-align:center
+}
+.event {
+  display:block;
+  background:#d8efff;
+  color:var(--blue);
+  padding:.35rem;
+  margin-top:.4rem;
+  font-size:.75rem;
+  font-weight:700
+}
+.camp-image {
+  height:280px
+}
+.camp-copy {
+  padding:1.5rem
+}
+.photo-gallery {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem
+}
+.photo-gallery img {
+  width:100%;
+  height:240px;
+  object-fit:cover;
+  border:5px solid var(--blue);
+  box-shadow:5px 5px 0 var(--yellow)
+}
+.admin-shell {
+  min-height:70vh;
+  background:#f4f8fb;
+  padding:3rem
+}
+.admin-layout {
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:230px 1fr;
+  gap:2rem
+}
+.admin-side {
+  background:var(--deep);
+  color:#fff;
+  padding:1.3rem
+}
+.admin-side a {
+  display:block;
+  color:#fff;
+  text-decoration:none;
+  padding:.8rem;
+  border-bottom:1px solid rgba(255,255,255,.15)
+}
+.admin-main {
+  background:#fff;
+  padding:2rem
+}
+.stats {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem
+}
+.stat {
+  border-top:6px solid var(--yellow);
+  background:#eaf4fb;
+  padding:1rem
+}
+.stat strong {
+  display:block;
+  font:700 2.5rem 'Barlow Condensed';
+  color:var(--blue)
+}
+.admin-table {
+  width:100%;
+  border-collapse:collapse;
+  margin-top:1rem
+}
+.admin-table th,.admin-table td {
+  text-align:left;
+  padding:.8rem;
+  border-bottom:1px solid #d5e1e9
+}
+.pill {
+  background:#d9f4df;
+  color:#13682a;
+  padding:.25rem .5rem;
+  border-radius:20px;
+  font-size:.75rem;
+  font-weight:800
+}
+@media(max-width:900px) {
+  .site-header {
+    gap:1rem
+  }
+  .main-nav {
+    gap:.5rem
+  }
+  .main-nav a {
+    font-size:.8rem
+  }
+  .hero-grid,.visit-section,.feature-strip {
+    grid-template-columns:1fr
+  }
+  .program-grid,.camp-grid {
+    grid-template-columns:1fr 1fr
+  }
+  .coach-grid,.roster-grid {
+    grid-template-columns:repeat(2,1fr)
+  }
+}
+@media(max-width:650px) {
+  .announcement {
+    font-size:.8rem
+  }
+  .site-header {
+    min-height:80px;
+    padding:0 18px
+  }
+  .brand {
+    min-width:0
+  }
+  .brand img {
+    width:58px;
+    height:58px
+  }
+  .brand strong {
+    font-size:2.3rem
+  }
+  .menu-toggle {
+    display:block;
+    margin-left:auto
+  }
+  .main-nav {
+    display:none;
+    position:absolute;
+    top:70px;
+    left:0;
+    right:0;
+    background:var(--blue);
+    padding:1rem;
+    flex-direction:column;
+    align-items:stretch
+  }
+  .main-nav.open {
+    display:flex
+  }
+  .page-wrap {
+    width:min(100% - 28px,1200px)
+  }
+  .program-grid,.content-grid,.form-grid,.footer-inner,.admin-layout,.camp-grid {
+    grid-template-columns:1fr
+  }
+  .photo-gallery {
+    grid-template-columns:1fr 1fr
+  }
+  .photo-gallery img {
+    height:180px
+  }
+  .coach-grid,.roster-grid {
+    grid-template-columns:1fr
+  }
+  .admin-shell {
+    padding:1rem
+  }
+  .calendar-grid>div {
+    padding:.35rem;
+    min-height:65px;
+    font-size:.75rem
+  }
+  .news-panel,.visit-section>div:first-child,.feature-strip>div:last-child {
+    padding:1.5rem
+  }
+}
+
+/* Interactive calendar controls and event cells. */
+.calendar-toolbar {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:.75rem;
+  flex-wrap:wrap;
+  margin:1.5rem 0;
+}
+
+.calendar-toolbar h2 {
+  min-width:220px;
+  margin:0;
+  color:var(--blue);
+  text-align:center;
+  font-family:'Barlow Condensed',Impact,sans-serif;
+}
+
+.calendar-toolbar label {
+  display:flex;
+  align-items:center;
+  gap:.4rem;
+  font-weight:800;
+}
+
+.calendar-toolbar select {
+  padding:.65rem;
+  border:2px solid var(--blue);
+  background:#fff;
+  font:inherit;
+}
+
+.calendar-grid .calendar-day {
+  min-height:120px;
+}
+
+.calendar-grid .event {
+  width:100%;
+  border:0;
+  text-align:left;
+  cursor:pointer;
+}
+
+.calendar-grid .event:hover {
+  background:var(--yellow);
+}
+
+.calendar-empty {
+  color:#7890a0;
+  font-size:.8rem;
+}
+
+.calendar-schedule {
+  margin-top:2rem;
+}
+
+/* Youth hockey pathway page. */
+.youth-hero {
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:2rem;
+  align-items:center;
+}
+
+.youth-hero img {
+  width:100%;
+  max-height:340px;
+  object-fit:contain;
+  background:#eaf3f8;
+}
+
+.pathway-grid {
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1rem;
+  margin:2rem 0 4rem;
+}
+
+.pathway-card {
+  min-height:280px;
+  padding:1.5rem;
+  border:5px solid var(--blue);
+  box-shadow:var(--shadow);
+}
+
+.pathway-card h2,
+.stingray-section h2,
+.learn-step h2,
+.learn-split h2,
+.adult-benefits h2,
+.adult-program-grid h2,
+.adult-league h2,
+.adult-ironman h2,
+.superstar-option h2,
+.superstars-contact h2 {
+  margin:.25rem 0 .7rem;
+  color:var(--blue);
+  font:700 clamp(1.8rem, 3vw, 2.7rem) 'Barlow Condensed', Impact, sans-serif;
+}
+
+.pathway-number {
+  color:var(--yellow);
+  font:700 2.5rem 'Barlow Condensed', Impact, sans-serif;
+}
+
+.pathway-blue {
+  color:#fff;
+  background:var(--blue);
+}
+
+.pathway-blue h2,
+.pathway-blue .text-link {
+  color:var(--yellow);
+}
+
+.pathway-yellow {
+  background:var(--yellow);
+}
+
+.pathway-white {
+  background:#fff;
+}
+
+.youth-feature {
+  margin-bottom:2rem;
+}
+
+.stingray-section,
+.learn-split,
+.adult-league {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2rem;
+  align-items:center;
+  margin:2rem 0 4rem;
+  padding:2rem;
+  background:#fff;
+  border-left:10px solid var(--yellow);
+  box-shadow:var(--shadow);
+}
+
+.stingray-section img,
+.learn-split img,
+.adult-league img {
+  width:100%;
+  max-height:300px;
+  object-fit:contain;
+  background:#eaf3f8;
+}
+
+.youth-values {
+  margin-bottom:3rem;
+}
+
+/* Learn to Play page. */
+.learn-hero {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  min-height:430px;
+  margin-bottom:3rem;
+  background:var(--yellow);
+  border:10px solid var(--blue);
+  box-shadow:var(--shadow);
+}
+
+.learn-hero-copy {
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:clamp(1.5rem, 4vw, 4rem);
+}
+
+.learn-hero h1,
+.adult-hero h1,
+.superstars-hero h1 {
+  margin:.2rem 0 1rem;
+  color:var(--blue);
+  font:700 clamp(3rem, 7vw, 6rem) 'Barlow Condensed', Impact, sans-serif;
+  line-height:.9;
+}
+
+.learn-hero-photo {
+  display:grid;
+  place-items:center;
+  padding:1rem;
+  background:#eaf3f8;
+}
+
+.learn-hero-photo img {
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+.learn-steps {
+  display:grid;
+  gap:1rem;
+  margin-bottom:3rem;
+}
+
+.learn-step {
+  display:grid;
+  grid-template-columns:80px 1fr;
+  gap:1rem;
+  align-items:center;
+  padding:1.25rem;
+  background:#fff;
+  border-right:8px solid var(--blue);
+}
+
+.learn-step > span {
+  display:grid;
+  place-items:center;
+  width:64px;
+  height:64px;
+  border-radius:50%;
+  color:#fff;
+  background:var(--blue);
+  font:700 2rem 'Barlow Condensed', Impact, sans-serif;
+}
+
+.learn-step h2 {
+  margin:0 0 .2rem;
+}
+
+.learn-step p {
+  margin:.2rem 0;
+}
+
+.learn-cta,
+.superstars-contact {
+  margin:3rem 0;
+  padding:2rem;
+  color:#fff;
+  background:var(--blue);
+  border:8px solid var(--yellow);
+  text-align:center;
+}
+
+.learn-cta h2,
+.superstars-contact h2 {
+  color:var(--yellow);
+}
+
+/* Adult hockey page. */
+.adult-hero {
+  display:grid;
+  grid-template-columns:1fr 1.15fr;
+  gap:0;
+  margin-bottom:3rem;
+  background:var(--blue);
+  box-shadow:var(--shadow);
+}
+
+.adult-hero-image {
+  min-height:380px;
+  background:#eaf3f8;
+}
+
+.adult-hero-image img {
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+.adult-hero-copy {
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:clamp(1.5rem, 4vw, 4rem);
+  color:#fff;
+}
+
+.adult-hero h1 {
+  color:var(--yellow);
+}
+
+.adult-benefits {
+  max-width:850px;
+  margin:0 auto 4rem;
+}
+
+.adult-benefits h2 {
+  text-align:center;
+}
+
+.benefit-row {
+  display:grid;
+  grid-template-columns:70px 1fr;
+  gap:1rem;
+  align-items:center;
+  padding:1rem;
+  border-bottom:2px solid #b7ccda;
+}
+
+.benefit-row span {
+  color:var(--yellow);
+  font:700 2rem 'Barlow Condensed', Impact, sans-serif;
+}
+
+.adult-program-grid {
+  display:grid;
+  grid-template-columns:repeat(2, 1fr);
+  gap:1.5rem;
+  margin-bottom:4rem;
+}
+
+.adult-program-grid article {
+  padding:1.25rem;
+  background:#fff;
+  border-top:8px solid var(--blue);
+}
+
+.adult-program-grid img {
+  width:100%;
+  height:190px;
+  object-fit:contain;
+  background:#eaf3f8;
+}
+
+.adult-league {
+  background:var(--yellow);
+  border-left-color:var(--blue);
+}
+
+.adult-ironman {
+  max-width:760px;
+  margin:0 auto 3rem;
+  padding:2rem;
+  background:#fff;
+  border:4px solid var(--blue);
+}
+
+/* Superstars Camp page. */
+.superstars-hero {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:2rem;
+  padding:clamp(1.5rem, 4vw, 4rem);
+  background:#fff;
+  border:10px solid var(--yellow);
+  box-shadow:var(--shadow);
+}
+
+.superstars-hero img {
+  width:100%;
+  max-height:360px;
+  object-fit:contain;
+}
+
+.superstars-hero h1 {
+  color:var(--blue);
+}
+
+.superstars-facts {
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1rem;
+  margin:2rem 0;
+}
+
+.superstars-facts > div {
+  display:flex;
+  flex-direction:column;
+  gap:.5rem;
+  padding:1.25rem;
+  color:#fff;
+  background:var(--blue);
+  border-bottom:8px solid var(--yellow);
+}
+
+.superstars-facts b {
+  color:var(--yellow);
+  font:700 1.5rem 'Barlow Condensed', Impact, sans-serif;
+}
+
+.superstars-intro {
+  max-width:850px;
+  margin:2rem auto 3rem;
+  padding:1.5rem;
+  font-size:1.15rem;
+  line-height:1.7;
+  background:#eaf3f8;
+  border-left:8px solid var(--blue);
+}
+
+.superstars-options {
+  display:grid;
+  gap:2rem;
+}
+
+.superstar-option {
+  display:grid;
+  grid-template-columns:260px 1fr;
+  gap:1.5rem;
+  align-items:center;
+  padding:1.5rem;
+  background:#fff;
+  box-shadow:var(--shadow);
+}
+
+.superstar-option img {
+  width:100%;
+  height:220px;
+  object-fit:contain;
+  background:#eaf3f8;
+}
+
+.skate-option {
+  border-left:10px solid var(--blue);
+}
+
+.hockey-option {
+  border-right:10px solid var(--yellow);
+}
+
+@media(max-width:900px) {
+  .youth-hero,
+  .learn-hero,
+  .stingray-section,
+  .learn-split,
+  .adult-hero,
+  .adult-league,
+  .superstars-hero {
+    grid-template-columns:1fr;
+  }
+
+  .pathway-grid,
+  .adult-program-grid,
+  .superstars-facts {
+    grid-template-columns:repeat(2, 1fr);
+  }
+}
+
+@media(max-width:650px) {
+  .pathway-grid,
+  .adult-program-grid,
+  .superstars-facts {
+    grid-template-columns:1fr;
+  }
+
+  .learn-step,
+  .superstar-option {
+    grid-template-columns:1fr;
+  }
+
+  .learn-step > span {
+    width:48px;
+    height:48px;
+  }
+}
+
+/* Consistent responsive layout across every page. */
+html {
+  overflow-x:hidden;
+}
+
+body {
+  min-width:320px;
+}
+
+.page-wrap,
+.question-box,
+.admin-layout {
+  width:min(1200px, calc(100% - clamp(28px, 5vw, 96px)));
+}
+
+.hero-grid,
+.feature-strip,
+.visit-section,
+.content-grid,
+.camp-grid,
+.program-grid,
+.coach-grid,
+.roster-grid,
+.photo-gallery,
+.footer-inner,
+.stats {
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+
+.hero-grid {
+  align-items:stretch;
+}
+
+.feature-card,
+.news-panel,
+.program-card,
+.visit-section,
+.camp-card,
+.info-card,
+.form-card,
+.question-box,
+.admin-main {
+  min-width:0;
+}
+
+.page-title h1,
+.section-head,
+.feature-strip h2,
+.visit-section h2,
+.question-box h2 {
+  font-size:clamp(2.25rem, 6vw, 5rem);
+}
+
+.page-title,
+.news-panel,
+.feature-strip > div:last-child,
+.visit-section > div:first-child,
+.question-box,
+.admin-main {
+  padding:clamp(1rem, 3vw, 3rem);
+}
+
+.photo-gallery img,
+.camp-image,
+.strip-photo,
+.card-art {
+  width:100%;
+  aspect-ratio:4 / 3;
+  height:auto;
+  min-height:0;
+}
+
+.photo-gallery img {
+  display:block;
+}
+
+.form-card,
+.question-box {
+  width:100%;
+  max-width:none;
+}
+
+.form-grid,
+.question-box .question-fields {
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+}
+
+.calendar-grid {
+  width:100%;
+  overflow:auto;
+}
+
+.calendar-grid > div {
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+
+.admin-shell {
+  padding:clamp(1rem, 4vw, 3rem);
+}
+
+.admin-table {
+  display:block;
+  overflow-x:auto;
+  white-space:nowrap;
+}
+
+@media(max-width:650px) {
+  .page-wrap,
+  .question-box,
+  .admin-layout {
+    width:calc(100% - 28px);
+  }
+
+  .hero-grid,
+  .feature-strip,
+  .visit-section,
+  .content-grid,
+  .camp-grid,
+  .program-grid,
+  .coach-grid,
+  .roster-grid,
+  .photo-gallery,
+  .footer-inner,
+  .stats {
+    grid-template-columns:1fr;
+  }
+
+  .calendar-grid {
+    font-size:.72rem;
+  }
+
+  .calendar-grid > div {
+    min-height:70px;
+    padding:.35rem;
+  }
+}
+
+/* Keep every photo fully visible inside its assigned space. */
+img {
+  max-width:100%;
+  object-fit:contain !important;
+}
+
+.photo-card,
+.strip-photo,
+.camp-image,
+.card-art {
+  background-size:contain !important;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-color:#eaf3f8;
+}
+
+.photo-gallery img,
+.feature-card img,
+.info-card img,
+.coach img,
+.roster img {
+  width:100%;
+  object-fit:contain !important;
+  background:#eaf3f8;
+}
+
+/* Desktop navigation dropdowns. */
+.nav-drop {
+  position:relative;
+  display:flex;
+  align-items:center;
+}
+
+.nav-drop .drop-menu {
+  display:none;
+  position:absolute;
+  top:100%;
+  left:-1rem;
+  z-index:20;
+  min-width:240px;
+  padding:.5rem;
+  background:var(--blue);
+  border:3px solid var(--yellow);
+  box-shadow:10px 10px 0 rgba(15,25,35,.28);
+}
+
+.nav-drop:hover .drop-menu,
+.nav-drop:focus-within .drop-menu {
+  display:block;
+}
+
+.drop-menu a {
+  display:block !important;
+  padding:.7rem !important;
+  color:#fff !important;
+  white-space:nowrap;
+}
+
+.drop-menu a:hover {
+  color:var(--yellow) !important;
+  text-shadow:0 0 4px rgba(255,200,0,.45);
+}
+
+/* Restored question form card. */
+.question-box {
+  width:min(1200px,calc(100% - 48px));
+  margin:0 auto 3rem;
+  padding:1.5rem;
+  background:#fff;
+  border:6px solid var(--blue);
+  box-shadow:var(--shadow);
+}
+
+.question-box h2 {
+  margin:.1rem 0 .4rem;
+  color:var(--blue);
+  font:700 2.4rem 'Barlow Condensed',Impact,sans-serif;
+}
+
+.question-box > p:not(.eyebrow) {
+  margin-top:0;
+}
+
+.question-box .question-fields {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1rem;
+}
+
+.question-box input,
+.question-box select,
+.question-box textarea {
+  width:100%;
+  padding:.8rem;
+  font:inherit;
+  border:2px solid #a8bfce;
+  background:#f8fbfd;
+}
+
+.question-box textarea {
+  min-height:120px;
+  grid-column:1 / -1;
+}
+
+.question-box button {
+  justify-self:start;
+}
+
+.question-box .question-message {
+  grid-column:1 / -1;
+}
+
+@media(max-width:900px) {
+  .main-nav {
+    gap:.5rem;
+  }
+
+  .main-nav a {
+    font-size:.8rem;
+  }
+}
+
+@media(max-width:650px) {
+  .nav-drop {
+    display:block;
+  }
+
+  .nav-drop .drop-menu {
+    position:static;
+    min-width:0;
+    padding-left:1rem;
+    border:0;
+    box-shadow:none;
+  }
+
+  .question-box {
+    width:calc(100% - 28px);
+    padding:1rem;
+  }
+
+  .question-box .question-fields {
+    grid-template-columns:1fr;
+  }
+
+  .question-box textarea,
+  .question-box .question-message {
+    grid-column:auto;
+  }
+}
